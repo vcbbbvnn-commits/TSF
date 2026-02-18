@@ -1,0 +1,214 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+.tox/
+.nox/
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Data, models, checkpoints
+/data/
+/data/data/
+/backend/checkpoints/
+/checkpoints/
+
+# Frontend / Node
+node_modules/
+npm-debug.log
+yarn-error-log
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+
+# Misc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# OneDrive temporary
+~$*
+# ===============================
+
+# PYTHON
+
+# ===============================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===============================
+
+# MACHINE LEARNING
+
+# ===============================
+
+# Model checkpoints
+
+checkpoints/
+*.pth
+*.pt
+*.pkl
+*.joblib
+
+# ===============================
+
+# DATA FILES
+
+# ===============================
+
+# Ignore all CSV files except sample datasets
+
+*.csv
+!samsung.csv
+!weather.csv
+
+# Ignore uploaded user data
+
+backend/data/
+
+# ===============================
+
+# NODE / FRONTEND
+
+# ===============================
+
+node_modules/
+frontend/node_modules/
+
+# Build output
+
+frontend/dist/
+frontend/build/
+
+# ===============================
+
+# ENVIRONMENT VARIABLES
+
+# ===============================
+
+.env
+.env.local
+.env.*.local
+
+# ===============================
+
+# IDE / EDITOR
+
+# ===============================
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# ===============================
+
+# LOGS & TEMP FILES
+
+# ===============================
+
+*.log
+logs/
+
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+.coverage
+
+# ===============================
+
+# OS FILES
+
+# ===============================
+
+.DS_Store
+Thumbs.db
